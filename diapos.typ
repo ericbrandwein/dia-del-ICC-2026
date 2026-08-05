@@ -200,29 +200,40 @@
     #image("img/kernel-vertex-cover-malo-tachado.svg", width: 40%)
   ][
     #image("img/kernel-vertex-cover-bueno.svg", width: 40%)
-  ][
+  ]  
+]
+
+== ¿Hay un vertex cover con *$k <= 1$* vértices?
+#align(center+horizon)[
+  #alternatives[
     #image("img/kernel-vertex-cover-removido.svg", width: 40%)
   ][
     #image("img/kernel-vertex-cover-bueno-2.svg", width: 40%)
-  ][
-    #image("img/kernel-vertex-cover-removido-2.svg", width: 40%)
-  ][
-    #grid(
-      columns: (1fr, auto, 1fr),
-      [
-        #image("img/kernel-vertex-cover.svg", width: 60%)
-        #text(1.5em)[Original]
-      ],
-      [
-        #text(2em)[$arrow.r.squiggly.long$]
-      ],
-      [
-        #image("img/kernel-vertex-cover-removido-2.svg", width: 60%)
-        #text(1.5em)[Kernel]
-      ]
-    )
   ]
-  #uncover("8")[#place(center+bottom, dy: -1em, text(1.5em)[*¡Sí!*])]
+]
+
+== ¿Hay un vertex cover con *$k <= 0$* vértices?
+#align(center+horizon)[
+  #image("img/kernel-vertex-cover-removido-2.svg", width: 40%)
+  #place(center+bottom, dy: -1em, text(1.5em)[*¡Sí!*])
+]
+
+== ¿Hay un vertex cover con $k <= 2$ vértices?
+#align(center+horizon)[
+  #grid(
+    columns: (1fr, auto, 1fr),
+    [
+      #image("img/kernel-vertex-cover.svg", width: 60%)
+      #text(1.5em)[Original]
+    ],
+    [
+      #text(2em)[$arrow.r.squiggly.long$]
+    ],
+    [
+      #image("img/kernel-vertex-cover-removido-2.svg", width: 60%)
+      #text(1.5em)[Kernel]
+    ]
+  )
 ]
 
 
